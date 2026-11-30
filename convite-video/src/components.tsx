@@ -22,7 +22,7 @@ export const Title: React.FC<{
   stagger?: number;
   align?: "center" | "left";
   lineHeight?: number;
-}> = ({ lines, size, color = C.wine, delay = 0, stagger = 6, align = "center", lineHeight = 0.95 }) => {
+}> = ({ lines, size, color = C.ink, delay = 0, stagger = 6, align = "center", lineHeight = 0.95 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   return (
@@ -62,7 +62,7 @@ export const Mono: React.FC<{
   color?: string;
   delay?: number;
   style?: React.CSSProperties;
-}> = ({ children, size = 34, color = C.wine, delay = 0, style }) => {
+}> = ({ children, size = 34, color = C.ink, delay = 0, style }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const p = spring({ frame: frame - delay, fps, config: SMOOTH, durationInFrames: 24 });
@@ -105,7 +105,7 @@ export const Confetti: React.FC<{
   speed?: number;
   delay?: number;
   opacity?: number;
-}> = ({ count = 40, colors = [C.wine, C.champagne], seed = "c", speed = 1, delay = 0, opacity = 1 }) => {
+}> = ({ count = 40, colors = [C.ink, C.silver], seed = "c", speed = 1, delay = 0, opacity = 1 }) => {
   const frame = useCurrentFrame();
   const { width, height } = useVideoConfig();
   const t = Math.max(0, frame - delay);

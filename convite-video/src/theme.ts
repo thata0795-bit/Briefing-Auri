@@ -17,11 +17,12 @@ export const FONTS = {
 };
 
 export const C = {
-  paper: "#FAF6EF",
-  wine: "#50172A",
-  card: "#5C1D33",
-  dark: "#2C0A15",
-  champagne: "#D9BBA9",
+  paper: "#F5F7FA", // branco frio
+  ink: "#0F2147", // azul escuro
+  card: "#17305E",
+  dark: "#081430",
+  silver: "#BFC6D1", // prata
+  silverLight: "#E3E7ED",
 };
 
 export const FPS = 30;

@@ -1,5 +1,5 @@
 import React from "react";
-import { AbsoluteFill, Img, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { AbsoluteFill, interpolate, OffthreadVideo, Sequence, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { Confetti, SceneOut, Title } from "../components";
 import { C } from "../theme";
 
@@ -25,13 +25,15 @@ export const Scene2: React.FC<{ duration: number }> = ({ duration }) => {
               borderRadius: 78,
               background: C.dark,
               padding: 18,
-              boxShadow: "0 50px 90px rgba(44,10,21,0.28), 0 10px 24px rgba(44,10,21,0.18)",
+              boxShadow: "0 50px 90px rgba(8,20,48,0.28), 0 10px 24px rgba(8,20,48,0.18)",
               transform: `translateY(${y + float}px) rotate(${tilt}deg)`,
               position: "relative",
             }}
           >
             <div style={{ width: "100%", height: "100%", borderRadius: 62, overflow: "hidden", background: C.paper }}>
-              <Img src={staticFile("convite1.png")} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+              <Sequence from={14} layout="none">
+                <OffthreadVideo src={staticFile("convite-isis.mp4")} muted style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+              </Sequence>
             </div>
             <div
               style={{

@@ -13,7 +13,7 @@ export const Scene1: React.FC = () => {
   const rule = spring({ frame: frame - 22, fps, config: { damping: 200 } });
   return (
     <AbsoluteFill style={{ background: C.paper, justifyContent: "center", alignItems: "center" }}>
-      <div style={{ textAlign: "center", color: C.wine, fontFamily: FONTS.serif, textTransform: "uppercase" }}>
+      <div style={{ textAlign: "center", color: C.ink, fontFamily: FONTS.serif, textTransform: "uppercase" }}>
         <div
           style={{
             fontSize: 150,
@@ -40,7 +40,7 @@ export const Scene1: React.FC = () => {
           style={{
             height: 2,
             width: 520 * rule,
-            background: C.wine,
+            background: C.ink,
             margin: "56px auto 48px",
           }}
         />

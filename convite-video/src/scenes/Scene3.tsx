@@ -14,7 +14,7 @@ const star = (cx: number, cy: number, R: number, r: number) => {
   return `M ${pts.join(" L ")} Z`;
 };
 
-const ICONS: Record<string, string[]> = {
+export const ICONS: Record<string, string[]> = {
   balao: [
     "M50 8 C73 8 84 28 80 47 C76 63 62 74 50 74 C38 74 24 63 20 47 C16 28 27 8 50 8 Z",
     "M37 24 C32 30 30 37 31 44",
@@ -42,14 +42,16 @@ const ICONS: Record<string, string[]> = {
   brilho: ["M50 10 C53 40 60 47 90 50 C60 53 53 60 50 90 C47 60 40 53 10 50 C40 47 47 40 50 10 Z"],
 };
 
-const Icon: React.FC<{
+export const Icon: React.FC<{
   name: keyof typeof ICONS;
   x: number;
   y: number;
   size: number;
   delay: number;
   rotate?: number;
-}> = ({ name, x, y, size, delay, rotate = 0 }) => {
+  color?: string;
+  strokeWidth?: number;
+}> = ({ name, x, y, size, delay, rotate = 0, color = C.ink, strokeWidth = 2.2 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const paths = ICONS[name];
@@ -81,8 +83,8 @@ const Icon: React.FC<{
             key={i}
             d={d}
             fill="none"
-            stroke={C.wine}
-            strokeWidth={2.2}
+            stroke={color}
+            strokeWidth={strokeWidth}
             strokeLinecap="round"
             strokeLinejoin="round"
             strokeDasharray={strokeDasharray}
