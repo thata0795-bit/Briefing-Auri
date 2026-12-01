@@ -30,19 +30,19 @@
   .lateral .fio{position:absolute;left:14px;top:70px;width:1.2px;height:90px;background:var(--txt)}
   .lateral .nome{position:absolute;left:0;top:180px;width:30px;white-space:nowrap;font-family:var(--sans);font-size:13px;font-weight:500;letter-spacing:.04em;writing-mode:vertical-rl;transform:rotate(180deg)}
 
-  .cartao{position:absolute;width:255px;height:340px;overflow:hidden;border-radius:4px;box-shadow:0 18px 40px rgba(30,30,20,.28);background:#ddd}
+  .cartao{position:absolute;width:250px;height:380px;overflow:hidden;border-radius:4px;box-shadow:0 18px 40px rgba(30,30,20,.28);background:#ddd}
   .cartao img{width:100%;height:100%;object-fit:cover;object-position:50% 0}
 
-  .pasta{position:absolute;left:240px;top:740px;width:600px;height:420px;background:var(--oliva-esc);border-radius:34px;
-         box-shadow:0 26px 60px rgba(40,46,20,.35);color:var(--off);text-align:center}
-  .pasta::before{content:"";position:absolute;left:0;right:0;top:-34px;height:70px;background:var(--oliva-esc);border-radius:24px 24px 0 0;
-                 clip-path:polygon(0 100%,0 30%,4% 0,96% 0,100% 30%,100% 100%)}
-  .pasta h2{position:absolute;top:90px;left:0;right:0;font-family:var(--serif);font-weight:400;font-size:132px;letter-spacing:-.04em;line-height:1;
+  .pasta-fundo{position:absolute;left:228px;top:618px;width:624px;height:560px;background:#3A4420;border-radius:30px;
+         box-shadow:0 26px 60px rgba(40,46,20,.30)}
+  .pasta{position:absolute;left:240px;top:742px;width:600px;height:436px;background:var(--oliva-esc);border-radius:30px;
+         box-shadow:0 -10px 30px rgba(20,24,8,.35),0 26px 60px rgba(40,46,20,.35);color:var(--off);text-align:center}
+  .pasta h2{position:absolute;top:58px;left:0;right:0;font-family:var(--serif);font-weight:400;font-size:126px;letter-spacing:-.04em;line-height:1;
             transform:scaleY(1.28);transform-origin:50% 0}
-  .pasta .fio{position:absolute;top:270px;left:50%;width:70px;height:1.4px;background:var(--areia);transform:translateX(-50%)}
-  .pasta p{position:absolute;top:300px;left:0;right:0;font-family:var(--sans);font-size:30px;font-weight:500;letter-spacing:.01em;color:var(--off)}
-  .pasta p b{font-weight:700}
-  .pasta svg{position:absolute;right:66px;bottom:42px;width:30px}
+  .pasta .fio{position:absolute;top:232px;left:50%;width:70px;height:1.4px;background:var(--areia);transform:translateX(-50%)}
+  .pasta p{position:absolute;top:258px;left:0;right:0;font-family:var(--sans);font-size:27px;font-weight:500;line-height:1.3;letter-spacing:.01em;color:var(--off);text-transform:uppercase}
+  .pasta p b{font-weight:700;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}
+  .pasta svg{position:absolute;right:62px;bottom:40px;width:30px}
 </style>
 </head>
 <body>
@@ -60,15 +60,16 @@
 
   <div class="lateral"><div class="ano">[ 2026 ]</div><div class="fio"></div><div class="nome">PORTFÓLIO DESIGNS</div></div>
 
-  <div class="cartao" style="left:226px;top:470px;transform:rotate(-9deg)"><img src="img/laryssa.png" alt=""></div>
-  <div class="cartao" style="left:368px;top:440px;transform:rotate(-3deg)"><img src="img/katiusce.png" alt=""></div>
-  <div class="cartao" style="left:500px;top:448px;transform:rotate(3.5deg)"><img src="img/cecy.png" alt="" style="object-position:50% 8%"></div>
-  <div class="cartao" style="left:620px;top:486px;transform:rotate(10deg)"><img src="img/luar.png" alt="" style="object-position:50% 12%"></div>
+  <div class="pasta-fundo"></div>
+  <div class="cartao" style="left:250px;top:500px;transform:rotate(-7deg)"><img src="img/laryssa.png" alt=""></div>
+  <div class="cartao" style="left:362px;top:470px;transform:rotate(-2deg)"><img src="img/katiusce.png" alt=""></div>
+  <div class="cartao" style="left:470px;top:476px;transform:rotate(3deg)"><img src="img/cecy.png" alt="" style="object-position:50% 8%"></div>
+  <div class="cartao" style="left:572px;top:506px;transform:rotate(8deg)"><img src="img/luar.png" alt="" style="object-position:50% 12%"></div>
 
   <div class="pasta">
     <h2>DESIGNS</h2>
     <div class="fio"></div>
-    <p>// para <b>Agência Taynara Castro</b></p>
+    <p>Desenvolvidos para<br><b>Agência Taynara Castro</b></p>
     <svg viewBox="0 0 24 24"><path d="M4 2 L4 20 L9 15 L12.5 22 L15.5 20.6 L12 13.8 L19 13.8 Z" fill="#F5F3EE"/></svg>
   </div>
 </section>
